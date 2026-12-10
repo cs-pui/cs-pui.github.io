@@ -1,0 +1,11 @@
+---
+institution: Barnard College 
+location: New York, New york
+deadline: 2027-01-04
+active: true
+type: Tenure Track
+url: https://barnard.wd1.myworkdayjobs.com/en-US/Faculty/details/Herbert-and-Florence-Irving-Assistant-Associate-Professor-of-Computer-Science_JR2026456
+---
+Barnard College seeks applications for the Herbert and Florence Irving Assistant/Associate/Professor of Computer Science (open rank) in Computer Science.  The Herbert and Florence Irving Professorship of Computer Science is focused on computer science as it relates to the study of cancer. We welcome candidates whose research combines methodological innovation in computing with substantive questions in cancer biology or medicine and who are committed to engaging undergraduates in research. The position offers opportunities to develop collaborations across Barnard College and Columbia University, including with Columbia’s Irving Institute for Cancer Dynamics (IICD) and Herbert Irving Comprehensive Cancer Center (HICCC).  Candidates must have a PhD in Computer Science or a related discipline and have a cancer-related research program.  Candidates for a tenured position must have a strong and sustained track record of excellence in scholarship, pedagogy, and service. 
+<br><br>
+🗓️ Review of applications will begin on approximately ***January 4, 2027*** and may continue until the position is filled.
