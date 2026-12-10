@@ -1,6 +1,6 @@
 ---
 institution: Barnard College 
-location: New York, New york
+location: New York, NY, USA
 deadline: 2027-01-04
 active: true
 type: Tenure Track
