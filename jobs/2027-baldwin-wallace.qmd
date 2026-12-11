@@ -1,0 +1,13 @@
+---
+institution: Baldwin Wallace University
+location: Berea, OH, USA
+deadline: 2027-01-05
+active: true
+type: Tenure Track
+url: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4ca93b73-7ad8-4b7e-9865-fba9ae4e8e47&ccId=9200344927168_2&lang=en_US&selectedMenuKey=CareerCenter&jobId=942390
+---
+Baldwin Wallace University invites applications for a full-time, tenure-track faculty position in Computer Science, starting in fall 2027. We seek an innovative educator who is passionate about preparing students for careers in a rapidly evolving computing profession and committed to excellence in undergraduate computing education. 
+<br>
+The Department has two complementary priorities for this position. First, we seek to strengthen the connection between disciplinary breadth and applied or industry experience. We value candidates who can contribute across the foundational areas of undergraduate computing while helping students connect fundamental computing concepts to meaningful real-world problems, professional practice, and career preparation. Second, we seek to strengthen our undergraduate curriculum in response to the rapidly changing role of artificial intelligence in computing and value candidates who can help students understand and use generative AI and other AI-enabled technologies thoughtfully and responsibly, including through attention to verification, security, ethics, human impact, and emerging applications across computing disciplines. Candidates may contribute to either or both of these priorities.
+<br><br>
+🗓️ Review of applications will begin on ***January 5, 2027*** and will continue until the position is filled.
