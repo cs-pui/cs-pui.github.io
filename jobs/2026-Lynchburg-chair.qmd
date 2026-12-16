@@ -2,7 +2,7 @@
 institution: University of Lynchburg
 location: Lynchburg, Virginia, USA
 deadline: 2026-10-20
-active: true
+active: false
 type: Tenure Track (Chair)
 url: http://paycomonline.net/v4/ats/web.php/portal/06E60EB4A3425A1B8B2E3A5F3F1E2A6F/jobs/310112
 review: rolling
